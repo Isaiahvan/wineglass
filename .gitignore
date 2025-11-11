@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3-journal
+
+# Environments
+.venv/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local data
+orderport.db
+orderport.db-journal
+.sync_state.json
+

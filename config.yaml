@@ -1,0 +1,15 @@
+clientId: 88881111
+defaults:
+  orders:
+    date: 2025-04-09
+  reservations:
+    startDate: 2023-05-01
+    endDate: 2023-05-03
+  customers:
+    updatedAfter: 2025-01-01
+    updatedBefore: 2025-06-29
+sync:
+  enableScheduler: false
+  intervalMinutes: 180
+theme: dark
+theme_name: Custom
