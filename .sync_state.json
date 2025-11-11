@@ -1,0 +1,106 @@
+{
+  "orders": {
+    "is_running": false,
+    "progress": 1.0,
+    "current_item": 309,
+    "total_items": 309,
+    "current_status": "\u2705 Completed! Synced 3958 orders and 9949 items",
+    "start_time": "2025-11-05T16:26:32.877105",
+    "count": 3958,
+    "error": null,
+    "sync_type": "orders",
+    "client_id": 88881111,
+    "start_date": "2025-01-01",
+    "end_date": "2025-11-05"
+  },
+  "customers": {
+    "is_running": false,
+    "progress": 0.0,
+    "current_item": 0,
+    "total_items": 0,
+    "current_status": "",
+    "start_time": null,
+    "count": 0,
+    "error": null,
+    "sync_type": "customers"
+  },
+  "customers_bulk": {
+    "is_running": false,
+    "progress": 0.0,
+    "current_item": 0,
+    "total_items": 0,
+    "current_status": "",
+    "start_time": null,
+    "count": 0,
+    "error": null,
+    "sync_type": "customers_bulk"
+  },
+  "catalog": {
+    "is_running": false,
+    "progress": 0.0,
+    "current_item": 0,
+    "total_items": 0,
+    "current_status": "",
+    "start_time": null,
+    "count": 0,
+    "error": null,
+    "sync_type": "catalog"
+  },
+  "reservations": {
+    "is_running": false,
+    "progress": 0.0,
+    "current_item": 0,
+    "total_items": 0,
+    "current_status": "",
+    "start_time": null,
+    "count": 0,
+    "error": null,
+    "sync_type": "reservations"
+  },
+  "wine_clubs": {
+    "is_running": false,
+    "progress": 0.0,
+    "current_item": 0,
+    "total_items": 0,
+    "current_status": "",
+    "start_time": null,
+    "count": 0,
+    "error": null,
+    "sync_type": "wine_clubs"
+  },
+  "wine_club_monthly": {
+    "is_running": false,
+    "progress": 0.0,
+    "current_item": 0,
+    "total_items": 0,
+    "current_status": "",
+    "start_time": null,
+    "count": 0,
+    "error": null,
+    "sync_type": "wine_club_monthly"
+  },
+  "sync_all": {
+    "is_running": false,
+    "progress": 1.0,
+    "current_item": 7,
+    "total_items": 7,
+    "current_status": "\u2705 Completed! Synced all data. Check results below.",
+    "start_time": "2025-11-11T17:39:25.355295",
+    "count": 0,
+    "error": null,
+    "sync_type": "sync_all",
+    "result": {
+      "errors": [],
+      "customers": 110,
+      "catalog": 1280,
+      "reservations": 7,
+      "orders": 22,
+      "order_items": 123,
+      "clubs": 152,
+      "club_members": 3310,
+      "club_member_monthly": 946,
+      "fact_orders": 3958,
+      "fact_items": 9949
+    }
+  }
+}
